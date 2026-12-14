@@ -19,7 +19,7 @@ library(tidyverse)
 library(rlist)
 
 ### A scripter ###
-data <- read_excel(Pollen_database, sheet = "Crest_db_100_CypCheno_Refined")
+data <- read_excel(Pollen_database, sheet = "Crest_db_100_CypCheno_Refined") #Dataset refine with 100 pollen count minimum and with the Cyperaceae and Chenopodiaceae taxa removed
 Crest_PSE <- read_excel(Pollen_database, sheet = "Crest_PSE")
 
 # Subset the data for the specified area

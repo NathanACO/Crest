@@ -97,14 +97,13 @@ summary_table <- data.frame(
   Max_Percent = max_percent
 )
 
-taxa_1percent = rownames(summary_table)[summary_table[, 2]< 1] ## Quite conservative, 1% threshold
+taxa_1percent = rownames(summary_table)[summary_table[, 2]< 1]
 
 merge_filter_taxa <- c(taxa_1percent,filtered_taxa)
-#merge_filter_taxa <- c(taxa_1percentmax,filtered_taxa)
 filter_taxa_sort <- unique(merge_filter_taxa)
 
 ##Taxa removed based on autoecology because they are not sensitive to the studied climate variables
-taxa_autoecology_remove <- c('Rumex','Crassulaceae','Apiaceae','Plantago','Fabaceae','Artemisia','Betula','Fabaceae','Apiaceae','Crassulaceae','Urticaceae','Armeria maritima','Plumbaginaceae','Lamiaceae','Pinus','Ericaceae','Polygonaceae','Liliaceae','Caryophyllaceae','Scrophulariaceae','Geraniaceae','Asteraceae','Poaceae','Rosaceae','Rubiaceae','Ranunculaceae','Brassicaceae')
+taxa_autoecology_remove <- c('Armeria maritima', 'Betula', 'Alnus', 'Ranunculaceae', 'Poaceae', 'Ericaceae','Polygonaceae','Liliaceae','Caryophyllaceae','Scrophulariaceae','Geraniaceae','Asteraceae','Rosaceae','Rubiaceae','Brassicaceae')
 filter_taxa_sort<- list.append(filter_taxa_sort,taxa_autoecology_remove)
 
 print(filter_taxa_sort)

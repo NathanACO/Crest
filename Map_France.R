@@ -19,7 +19,7 @@ conflicts_prefer(dplyr::filter)
 #country_elevation_df <- country_elevation_df %>% filter(elevation >= 0 & elevation <= 500)
 
 # Load Pollen Database metadata
-Pollen_Database_Stat <- read_excel("Subset_Neo_Pollen_DB.xlsx", sheet = "Metadata")
+Pollen_Database_Stat <- read_excel("Map_France_with_Sites.xlsx", sheet = "Metadata")
 
 # Create the original etopo2 color palette
 etopo_cols <- rev(etopo.colors(8))

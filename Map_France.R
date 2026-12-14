@@ -13,8 +13,6 @@ country_transformed <- st_transform(country_sf)
 country_elevation <- get_elev_raster(locations = country_transformed, z = 8, clip = "locations", override_size_check = TRUE)
 country_elevation_df <- as.data.frame(country_elevation, xy = T) %>% na.omit()
 colnames(country_elevation_df)[3] <- "elevation"
-#Pollen_Database_Stat <- read_excel("Subset_Neo_Pollen_DB.xlsx", sheet = "Metadata")
-#country_map2 <- ggplot() + geom_tile(data = country_elevation_df,aes(x = x, y = y, fill = elevation)) + xlim(-5,10) + ylim(40,55) + scale_fill_etopo() + coord_sf() + theme_minimal() + theme(text = element_text(family = "France", color = "#22211d"), axis.line = element_blank(),axis.text.x = element_blank(),axis.text.y = element_blank(),axis.ticks = element_blank(),axis.title.x = element_blank(),axis.title.y = element_blank(),legend.position = "none",panel.grid.major = element_line(color = "white", size = 0.2),panel.grid.minor = element_blank(),plot.title = element_text(size=18, color="grey20", hjust=1, vjust=-5),plot.caption = element_text(size=8, color="grey70", hjust=.15, vjust=20),plot.margin = unit(c(t=0, r=0, b=0, l=0),"lines"),plot.background = element_rect(fill = "white", color = NA), panel.background = element_rect(fill = "white", color = NA),panel.border = element_blank()) +labs(x = "", y = NULL, title = "Topographic map of France")
 
 conflicts_prefer(dplyr::filter)
 # Filter elevation data to only include 0 to 500m

@@ -19,7 +19,6 @@ library(tidyverse)
 library(rlist)
 
 ### A scripter ###
-#data <- read_excel(Pollen_database, sheet = "Crest_db_100_pollen_CypChenoOut")
 data <- read_excel(Pollen_database, sheet = "Crest_db_100_CypCheno_Refined")
 Crest_PSE <- read_excel(Pollen_database, sheet = "Crest_PSE")
 
